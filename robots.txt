@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chicopeetreeservices.com/sitemap.xml
